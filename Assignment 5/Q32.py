@@ -1,0 +1,14 @@
+f = open("sample.txt", "r")
+data = f.read()
+
+upper = lower = 0
+
+for ch in data:
+    if ch.isupper():
+        upper += 1
+    elif ch.islower():
+        lower += 1
+
+print("Uppercase:", upper)
+print("Lowercase:", lower)
+f.close()
